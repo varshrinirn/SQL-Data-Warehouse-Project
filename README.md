@@ -6,25 +6,6 @@ This project demonstrates practical Data Engineering concepts, including SQL-bas
 
 ---
 
-## Table of Contents
-
-1. [Project Overview](#project-overview)
-2. [Project Objectives](#project-objectives)
-3. [Data Sources](#data-sources)
-4. [High-Level Architecture](#high-level-architecture)
-5. [Medallion Architecture](#medallion-architecture)
-6. [Data Flow and Lineage](#data-flow-and-lineage)
-7. [Data Integration](#data-integration)
-8. [Data Modelling](#data-modelling)
-9. [Data Catalog](#data-catalog)
-10. [Repository Structure](#repository-structure)
-11. [Technologies and Tools](#technologies-and-tools)
-12. [Key Concepts Implemented](#key-concepts-implemented)
-13. [How to Run the Project](#how-to-run-the-project)
-14. [Project Outcome](#project-outcome)
-
----
-
 ## 1. Project Overview
 
 The objective of this project is to design and implement a centralized SQL Server Data Warehouse by integrating data from two different source systems:
