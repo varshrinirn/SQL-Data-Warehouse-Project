@@ -153,12 +153,15 @@ The `docs/` directory contains the following project documentation:
 
 ## Repository Structure
 
-```text
 SQL-Data-Warehouse-Project/
 │
 ├── datasets/
-│   ├── source_crm/
-│   └── source_erp/
+│   ├── CUST_AZ12.csv
+│   ├── LOC_A101.csv
+│   ├── PX_CAT_G1V2.csv
+│   ├── cust_info.csv
+│   ├── prd_info.csv
+│   └── sales_details.csv
 │
 ├── docs/
 │   ├── data_architecture.drawio.png
@@ -171,7 +174,8 @@ SQL-Data-Warehouse-Project/
 │   └── requirements.md
 │
 ├── scripts/
-│
+├── tests/
+├── LICENSE
 └── README.md
 ```
 
